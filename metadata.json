@@ -1,0 +1,7 @@
+{
+  "name": "Focus One",
+  "description": "A minimalist, distraction-free app to help you focus on what truly matters by limiting priorities to three, organizing notes simply, and summarizing long text with AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
